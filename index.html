@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+    <link rel="manifest" href="manifest.json">
+
+<head>
+  <title>Law Study App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<script>
+if ("serviceWorker" in navigator) {
+  navigator.serviceWorker.register("service-worker.js");
+}
+</script>
+
+<body>
+  <h1>📚 Law Study App</h1>
+
+  <button onclick="toggleMode()">🌙 Dark / ☀️ Light</button>
+
+  <h2>Subjects</h2>
+  <ul>
+    <li>Contract Law</li>
+    <li>Criminal Law</li>
+    <li>Constitutional Law</li>
+  </ul>
+
+  <h2>Case Law Reminder</h2>
+  <input placeholder="Enter case name">
+  <button>Save</button>
+
+  <script src="app.js"></script>
+</body>
+</html>
